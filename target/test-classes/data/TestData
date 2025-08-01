@@ -1,0 +1,18 @@
+# Booking Test Data
+booking.fname=John
+booking.lname=Doe
+booking.email=John@gmail.com
+booking.mobile=1234567890
+booking.event_type=Birthday
+booking.event_date=2025-12-19
+booking.event_time=11:30AM
+booking.guest_count=100
+booking.address=Sector 11
+booking.city=Chennai
+booking.pincode=522001
+
+# Contact Us Test Data
+contact.name=John
+contact.email=John@gmail.com
+contact.subject=Booking confirmation
+contact.message=Kindly confirm my booking
